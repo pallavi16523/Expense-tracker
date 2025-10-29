@@ -1,0 +1,117 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #222;
+  display: flex;
+  justify-content: center;
+  padding: 50px 0;
+}
+
+.container {
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 8px;
+  width: 800px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: nowrap;
+  margin-bottom: 20px;
+}
+
+form input,
+form select {
+  padding: 8px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+#expense-name {
+  flex: 1.5;
+}
+
+#expense-amount {
+  flex: 1;
+}
+
+#expense-category {
+  flex: 1.2;
+}
+
+#expense-date {
+  flex: 1.2;
+}
+
+#add-expense {
+  background-color: #2ecc71;
+  color: #fff;
+  border: none;
+  padding: 9px 14px;
+  font-size: 12px;
+  cursor: pointer;
+  border-radius: 4px;
+  flex: 0.8;
+}
+
+#add-expense:hover {
+  background-color: #27ae60;
+}
+
+/* Table Styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 10px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  text-align: center;
+  padding: 8px;
+}
+
+th {
+  background-color: #f4f4f4;
+}
+
+/* Action Buttons */
+button.action-btn {
+  padding: 4px 8px;
+  margin: 0 2px;
+  cursor: pointer;
+  border: 1px solid #000;
+  background-color: #fff;
+  border-radius: 4px;
+}
+
+button.action-btn:hover {
+  background-color: #ddd;
+}
+
+
+.All-food{
+    display: flex;
+    flex-direction: row;
+    
+}
+.total-amount {
+    display: flex;
+    flex-direction: column;
+    justify-items: flex-end;
+    align-items: flex-end;
+}
+.amount {
+    display:flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-content: flex-end;
+}
